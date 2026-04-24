@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <div id="greengb">Tour Booking Form</div>
+
+    <h2>Note: * Mandatory Fields</h2>
+
+    <div style="border: 1px solid white;"> </div>
+
+    <label for="FullNameId" class="browngs"> Full Name <span>*</span>:</label><br>
+    <input type="text" id="FullNameId" name="FullName" required><br><br>
+
+    <label for="emailId" class="browngs"> Email Address<span>*</span>:</label><br>
+    <input type="email" id="emailId" name="EmailAddress" required><br><br>
+
+    <label for="selectedId" class="browngs"> Select Tour Package<span>*</span>:</label><br>
+
+    <select class="yellowgb" id="selectedId">
+        <option value="select Tour package"> select package</option>
+        <option value="select Tour Package">Ooty & Kodaikanal</option>
+        <option value="select Tour Package">Island</option>
+    </select><br><br>
+
+    <label for="numberId" class="browngs"> Number of persons<span>*</span>:</label><br>
+    <input type="number" id="numberId"><br><br>
+
+    <label for="DateId" class="browngs"> Date<span>*</span>:</label><br>
+    <input type="date" id="DateId"><br>
+
+    <label for=" availId" class="browngs"> What Would you want to avail?<span>*</span>:</label><br>
+
+    <input type="checkbox" id="BoardingId">
+    <label for="BoardingId">Boarding</label><br>
+
+    <input type="checkbox" id="FoodId">
+    <label for="FoodId"> Food</label><br>
+
+    <input type="checkbox" id="sightId">
+    <label for="sightId">Sight seeing</label><br>
+
+    <label for="TermId" class="browngs">Terms and Conditions<span>*</span></label><br><br>
+
+    <input type="radio"  name="Terms and Conditions" id="AgreeId" value="IAgree">
+    <label for="AgreeId" id="agree"> I Agree</label><br>
+
+    <button> Book Now</button>
+</body>
+</html>

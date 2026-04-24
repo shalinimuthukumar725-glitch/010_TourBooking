@@ -1,0 +1,68 @@
+body{
+    text-align: left;
+    background-image: url(./image2/image1.jpg);
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size:65% ;
+    height: 510px;
+
+    margin: 10px auto; 
+    padding: 0px 15px 70px 15px;
+    width: 63%;
+    }
+    #greengb{
+        color: white;
+        padding-bottom: 5px;
+        border: 5px;
+        padding-top: 1px;
+        font-size: 40px;
+        font-weight: bolder;
+        }
+    h2{
+        color: red;
+        padding-top:5px;
+        padding-bottom: 5px;
+        border: 0;
+        margin: 0;
+    }
+button{
+       background-color: red;
+       color: white;
+       font: 20px normal;
+       border-radius: 8%;
+       height: 34px;
+       border: none;
+    }
+    .yellowgb{
+            ::placeholder
+            color: ::content;color: grey;
+            width: 178px;height: 23px;      
+    }
+    #AgreeId{
+        margin-top: 3px;bottom: 10px;
+        appearance:none;
+        border: 2px solid black; border-radius: 50%;
+        width: 20px; height: 20px;
+    }
+    #DateId{ 
+        width: 170px;height: 20px;
+        ::placeholder
+        color: ::content;color:grey;
+    }
+        #BoardingId,#FoodId,#sightId{
+        margin-top: 5px;
+        appearance:none;
+        border:2px solid black;
+        border-radius: 8%;
+        width: 20px;height:20px ;
+    }
+    .browngs{
+        font-weight: bold;
+    }
+    span{
+        color: red;
+        size: 10px;
+    }
+    #availId{
+        top: 20px;
+    }
